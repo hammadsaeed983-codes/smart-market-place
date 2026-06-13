@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarketX | Premium Electronics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-layout">
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">MarketX</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search products..." id="search">
+        </div>
+        <a href="cart.html" class="cart-btn">Cart (<span id="cart-count">0</span>) 🛒</a>
+    </header>
+
+    <!-- Sidebar (Desktop) -->
+    <aside class="sidebar">
+        <h3>Categories</h3>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">All Products</a></li>
+                <li><a href="#">Phones</a></li>
+                <li><a href="#">Laptops</a></li>
+                <li><a href="#">Accessories</a></li>
+            </ul>
+        </nav>
+        <div class="promo">
+            <p>New Season Sale</p>
+            <small>Up to 50% off</small>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="products" id="productList">
+        <!-- Products will be injected here by JavaScript -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2023 MarketX. Designed with CSS Grid.</p>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
