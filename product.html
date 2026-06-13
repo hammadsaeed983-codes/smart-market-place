@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-layout">
+    <header class="navbar">
+        <div class="logo">MarketX</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="cart.html">Cart</a>
+        </div>
+    </header>
+
+    <main class="product-detail-container">
+        <div class="product-image-wrapper">
+            <img src="" alt="Product Image" id="productImg">
+        </div>
+        
+        <div class="product-info-wrapper">
+            <h1 id="productName" class="product-title">Product Name</h1>
+            <p id="productCategory" class="product-category">Category</p>
+            <h2 id="productPrice" class="product-price">$0.00</h2>
+            <p class="product-description">
+                Experience the next generation of technology. This device features cutting-edge performance, a stunning display, and all-day battery life. Perfect for professionals and enthusiasts alike.
+            </p>
+            
+            <div class="actions">
+                <button onclick="addToCart()" class="btn-primary">Add to Cart</button>
+                <button class="btn-secondary">❤️ Wishlist</button>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

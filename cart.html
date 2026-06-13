@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-layout">
+    <header class="navbar">
+        <div class="logo">MarketX</div>
+        <a href="index.html" class="btn-secondary">Continue Shopping</a>
+    </header>
+
+    <main class="cart-main">
+        <h1>Your Shopping Cart</h1>
+        
+        <div class="cart-content">
+            <div id="cartItems" class="cart-items-container">
+                <!-- Items injected here -->
+            </div>
+
+            <aside class="cart-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Tax (5%)</span>
+                    <span id="tax">$0.00</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span id="total">$0.00</span>
+                </div>
+                <button class="btn-primary full-width" onclick="alert('Proceeding to Checkout...')">Checkout</button>
+            </aside>
+        </div>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
